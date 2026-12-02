@@ -130,7 +130,7 @@ module.exports = async (req, res) => {
         'Authorization': `Bearer ${AIRTABLE_API_KEY}`,
         'Content-Type': 'application/json'
       },
-      body: JSON.stringify({ fields: airtableFields })
+      body: JSON.stringify({ fields: airtableFields, typecast: true })
     });
 
     if (!response.ok) {
